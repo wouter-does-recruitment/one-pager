@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Early-stage leadership search · Wouter Jaarsma, Does Recruitment</title>
+<meta name="description" content="Founder, co-founder and senior leadership search for venture studios, investors and early-stage technology companies across Europe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --ground:#FFFFFF;
+  --ink:#15201C;
+  --muted:#46534D;
+  --forest:#1E4D3F;
+  --forest-ink:#FFFFFF;
+  --forest-soft:#D3E3DC;
+  --tint:#EEF3F0;
+  --rule:#C9D6D0;
+  --link:#1E4D3F;
+  color-scheme: light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101714;
+    --ink:#E8EFEB;
+    --muted:#A9B8B1;
+    --forest:#24594A;
+    --forest-ink:#FFFFFF;
+    --forest-soft:#CFE0D8;
+    --tint:#18221E;
+    --rule:#2E3D37;
+    --link:#9FD0BD;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101714;
+  --ink:#E8EFEB;
+  --muted:#A9B8B1;
+  --forest:#24594A;
+  --forest-ink:#FFFFFF;
+  --forest-soft:#CFE0D8;
+  --tint:#18221E;
+  --rule:#2E3D37;
+  --link:#9FD0BD;
+  color-scheme: dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:Manrope,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--link)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+h1,h2,h3{margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+
+/* top */
+.top{background:var(--forest);color:var(--forest-ink)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0}
+.mark{font-weight:800;font-size:17px;letter-spacing:-0.01em;color:var(--forest-ink);text-decoration:none}
+.bar a.small{color:var(--forest-soft);font-weight:600;font-size:15px;text-decoration:none}
+.bar a.small:hover{color:var(--forest-ink);text-decoration:underline}
+.hero{padding:56px 0 72px;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.hero h1{font-size:clamp(40px,7vw,80px);line-height:1.02;font-weight:800;letter-spacing:-0.035em;max-width:16ch}
+.hero .lead{font-size:clamp(18px,2.2vw,21px);line-height:1.5;color:var(--forest-soft);max-width:44ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none}
+.btn.solid{background:var(--forest-ink);color:#1E4D3F}
+.btn.solid:hover{background:#E6F0EB}
+.btn.line{border:1.5px solid var(--forest-soft);color:var(--forest-ink)}
+.btn.line:hover{background:rgba(255,255,255,.08)}
+.where{font-size:15px;color:var(--forest-soft)}
+
+/* sections */
+section{padding:72px 0;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.sec{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media (min-width:860px){.sec{grid-template-columns:260px minmax(0,1fr);gap:48px}}
+.sec > h2{font-size:24px;line-height:1.25;font-weight:800;letter-spacing:-0.015em}
+.body{max-width:64ch}
+.body p + p{margin-top:16px}
+.muted{color:var(--muted)}
+
+.signals{margin:28px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:10px 32px}
+@media (min-width:640px){.signals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.signals li{display:flex;gap:12px;align-items:baseline}
+.signals li::before{content:"";flex:none;width:7px;height:7px;background:var(--forest);transform:translateY(-2px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .signals li::before{background:var(--link)}}
+:root[data-theme="dark"] .signals li::before{background:var(--link)}
+
+.quote{background:var(--tint);border-bottom:0}
+.quote p{font-size:clamp(26px,3.6vw,40px);line-height:1.2;font-weight:700;letter-spacing:-0.02em;max-width:26ch}
+.quote p span{display:block;color:var(--muted);font-weight:600}
+
+.roles{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.roles li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:20px 0;border-bottom:1px solid var(--rule)}
+@media (min-width:640px){.roles li{grid-template-columns:240px minmax(0,1fr);gap:24px}}
+.roles h3{font-size:18px;font-weight:800;line-height:1.35}
+.roles p{color:var(--muted)}
+
+.facts{display:flex;flex-wrap:wrap;gap:20px 56px;margin-bottom:32px}
+.fact b{display:block;font-size:48px;line-height:1;font-weight:800;letter-spacing:-0.03em;color:var(--link)}
+.fact span{display:block;margin-top:8px;font-size:15px;color:var(--muted);max-width:24ch;line-height:1.45}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 32px;padding:0;list-style:none}
+.chips li{font-size:15px;font-weight:600;padding:6px 14px;border:1px solid var(--rule);border-radius:999px}
+.case{background:var(--tint);border-radius:10px;padding:24px 26px}
+.case h3{font-size:18px;font-weight:800;margin-bottom:8px}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media (min-width:640px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two h3{font-size:18px;font-weight:800;margin-bottom:8px}
+.models{margin:12px 0 0;padding-left:20px}
+
+.intros{margin:0;padding-left:20px}
+.intros li + li{margin-top:8px}
+
+/* contact */
+.contact{background:var(--forest);color:var(--forest-ink);padding:72px 0}
+.contact h2{font-size:clamp(28px,4vw,44px);line-height:1.12;font-weight:800;letter-spacing:-0.025em;max-width:20ch}
+.contact .lead{margin-top:16px;color:var(--forest-soft);max-width:52ch;font-size:18px}
+.cards{margin:36px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media (min-width:760px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cards a{display:block;min-height:48px;padding:18px 20px;border:1.5px solid rgba(255,255,255,.3);border-radius:10px;color:var(--forest-ink);text-decoration:none;overflow-wrap:anywhere}
+.cards a:hover{background:rgba(255,255,255,.08);border-color:var(--forest-soft)}
+.cards small{display:block;font-size:14px;color:var(--forest-soft);margin-bottom:2px}
+.cards strong{font-size:17px}
+footer{padding:28px 0 36px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="mark" href="#">Does Recruitment</a>
+      <a class="small" href="#contact">Get in touch</a>
+    </div>
+    <header class="hero">
+      <h1>Early-stage leadership search</h1>
+      <p class="lead">I help venture studios, investors and early-stage technology companies find the founders, co-founders and senior leaders who get a venture off the ground.</p>
+      <div class="actions">
+        <a class="btn solid" href="mailto:wouter@doesrecruitment.com">Email Wouter</a>
+        <a class="btn line" href="https://www.linkedin.com/in/wouterjaarsma/" rel="noopener" target="_blank">View LinkedIn</a>
+      </div>
+      <p class="where">Wouter Jaarsma, founder of Does Recruitment. Based in Barcelona, working across Europe.</p>
+    </header>
+  </div>
+</div>
+
+<main>
+  <section id="approach">
+    <div class="wrap sec">
+      <h2>Not traditional executive search</h2>
+      <div class="body">
+        <p>I focus on founder, co-founder and senior leadership roles at the earliest stages, when the team is still small and one key hire can change the trajectory of the company.</p>
+        <p class="muted">At this stage there is often no established brand, large team or proven commercial organisation yet. The opportunity may still be a technology, IP, a research project or an early venture thesis. So the search goes well beyond experience on paper. I look for:</p>
+        <ul class="signals">
+          <li>Founder mentality and motivation</li>
+          <li>Comfort operating under uncertainty</li>
+          <li>Commercial instinct</li>
+          <li>Technical credibility, where relevant</li>
+          <li>Fundraising and stakeholder skills</li>
+          <li>The ability to build teams from zero</li>
+          <li>Fit with the technology, investors and stage of the venture</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" aria-label="Search objective">
+    <div class="wrap">
+      <p>The goal isn’t simply an experienced executive. <span>It’s someone who can turn an early opportunity into a company.</span></p>
+    </div>
+  </section>
+
+  <section id="assignments">
+    <div class="wrap sec">
+      <h2>Typical assignments</h2>
+      <ul class="roles">
+        <li><h3>Founder / Co-Founder</h3><p>Entrepreneurial leaders who can build a company around a technology, IP or an existing venture concept.</p></li>
+        <li><h3>CEO / Venture CEO</h3><p>Leaders for newly created or very early-stage businesses moving towards fundraising, commercialisation and scale.</p></li>
+        <li><h3>CTO / Technical Co-Founder</h3><p>Technical leaders who take ownership of product, engineering and technology development.</p></li>
+        <li><h3>COO / Commercial Co-Founder</h3><p>Operators who bring execution, commercial capability and structure to an early founding team.</p></li>
+        <li><h3>Critical first hires</h3><p>Sometimes the most important next hire isn’t C-level, but a specialist who unlocks the next stage of technical or commercial development.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="track-record">
+    <div class="wrap sec">
+      <h2>Venture-building track record</h2>
+      <div>
+        <div class="facts">
+          <div class="fact"><b>25+</b><span>ventures supported with founder and leadership searches</span></div>
+          <div class="fact"><b>2.5 years</b><span>with The Collider, the deep-tech venture builder at Mobile World Capital</span></div>
+        </div>
+        <p class="body">My work includes CEO / Co-Founder, CTO, COO / Co-Founder and critical technical searches, as well as founder and leadership talent mapping for new venture creation, across:</p>
+        <ul class="chips">
+          <li>Biotech and health</li>
+          <li>Medical technology</li>
+          <li>Robotics and autonomous systems</li>
+          <li>Energy and climate tech</li>
+          <li>Advanced materials</li>
+          <li>Engineering and industrial tech</li>
+          <li>Food and agri-tech</li>
+          <li>AI-enabled businesses</li>
+        </ul>
+        <div class="case">
+          <h3>Example: PLANARIS</h3>
+          <p>A change in the founding team created a need to rebuild leadership capacity. I led the search for a new COO / Co-Founder, then helped identify a critical RF / antenna engineer for the venture’s next stage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap sec">
+      <h2>How I work</h2>
+      <div class="two">
+        <div>
+          <h3>Across Europe</h3>
+          <p class="muted">Based in Barcelona, with an international network and search method. Searches regularly cover Spain, the Netherlands, Germany, France, Switzerland, the Nordics and the UK.</p>
+        </div>
+        <div>
+          <h3>Flexible fees</h3>
+          <p class="muted">Structured around the venture’s stage and funding:</p>
+          <ul class="models muted">
+            <li>Cash-based search fee</li>
+            <li>Equity-based structure</li>
+            <li>Hybrid of cash and equity</li>
+          </ul>
+          <p class="muted" style="margin-top:12px">For selected ventures, I take part of the fee in equity when the hire is fundamental to creating enterprise value.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="introductions">
+    <div class="wrap sec">
+      <h2>Who I’d like to meet</h2>
+      <div class="body">
+        <ul class="intros">
+          <li>Venture studios building new companies</li>
+          <li>VC funds whose portfolio companies have founder or leadership gaps</li>
+          <li>Deep-tech spinouts looking for a commercial co-founder or CEO</li>
+          <li>Family offices investing in early-stage technology</li>
+          <li>Founders and investors who know the technology is strong, but the leadership team is incomplete</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="contact" id="contact">
+  <div class="wrap">
+    <h2>Have a promising venture with a leadership gap?</h2>
+    <p class="lead">Getting the right leadership in place is often the most important next step. Let’s talk about who you need.</p>
+    <ul class="cards">
+      <li><a href="mailto:wouter@doesrecruitment.com"><small>Email</small><strong>wouter@doesrecruitment.com</strong></a></li>
+      <li><a href="tel:+34640617961"><small>Phone</small><strong>+34 640 61 79 61</strong></a></li>
+      <li><a href="https://www.linkedin.com/in/wouterjaarsma/" rel="noopener" target="_blank"><small>LinkedIn</small><strong>linkedin.com/in/wouterjaarsma</strong></a></li>
+    </ul>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Wouter Jaarsma, Founder, Does Recruitment</span>
+    <span>Barcelona, Europe</span>
+  </div>
+</footer>
+
+</body>
+</html>
