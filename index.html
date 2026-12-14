@@ -111,6 +111,14 @@ section:last-of-type{border-bottom:0}
 .case{background:var(--tint);border-radius:10px;padding:24px 26px}
 .case h3{font-size:18px;font-weight:800;margin-bottom:8px}
 
+.current{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media (min-width:760px){.current{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.current li{background:var(--tint);border-radius:10px;padding:22px 24px;border-top:4px solid var(--forest)}
+.current h3{font-size:15px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.current .org{font-size:24px;line-height:1.2;font-weight:800;letter-spacing:-0.015em}
+.current .field{margin-top:6px;font-size:15px;color:var(--muted)}
+.more{margin-top:20px;color:var(--muted)}
+.more a{font-weight:700}
 .two{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
 @media (min-width:640px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .two h3{font-size:18px;font-weight:800;margin-bottom:8px}
@@ -145,7 +153,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <h1>Early-stage leadership search</h1>
       <p class="lead">I help venture studios, investors and early-stage technology companies find the founders, co-founders and senior leaders who get a venture off the ground.</p>
       <div class="actions">
-        <a class="btn solid" href="mailto:wouter@doesrecruitment.com">Email Wouter</a>
+        <a class="btn solid" href="mailto:wouter@doesrecruitment.com" target="_blank" rel="noopener">Email Wouter</a>
         <a class="btn line" href="https://www.linkedin.com/in/wouterjaarsma/" rel="noopener" target="_blank">View LinkedIn</a>
       </div>
       <p class="where">Wouter Jaarsma, founder of Does Recruitment. Based in Barcelona, working across Europe.</p>
@@ -211,10 +219,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <li>Food and agri-tech</li>
           <li>AI-enabled businesses</li>
         </ul>
-        <div class="case">
-          <h3>Example: PLANARIS</h3>
-          <p>A change in the founding team created a need to rebuild leadership capacity. I led the search for a new COO / Co-Founder, then helped identify a critical RF / antenna engineer for the venture’s next stage.</p>
-        </div>
+</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="current">
+    <div class="wrap sec">
+      <h2>Currently working on</h2>
+      <div>
+        <ul class="current">
+          <li><h3>Co-Founder &amp; CEO</h3><p class="org">AUMMIS</p><p class="field">Gynaecologic oncology</p></li>
+          <li><h3>Co-Founder &amp; CTO</h3><p class="org">BraidStent</p><p class="field">Medical devices</p></li>
+          <li><h3>Co-Founder &amp; COO</h3><p class="org">PLANARIS</p><p class="field">Space and defence deep tech</p></li>
+        </ul>
+        <p class="more">And several other founder and leadership searches. <a href="#contact">Ask me about open roles</a></p>
       </div>
     </div>
   </section>
@@ -262,7 +281,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <h2>Have a promising venture with a leadership gap?</h2>
     <p class="lead">Getting the right leadership in place is often the most important next step. Let’s talk about who you need.</p>
     <ul class="cards">
-      <li><a href="mailto:wouter@doesrecruitment.com"><small>Email</small><strong>wouter@doesrecruitment.com</strong></a></li>
+      <li><a href="mailto:wouter@doesrecruitment.com" target="_blank" rel="noopener"><small>Email</small><strong>wouter@doesrecruitment.com</strong></a></li>
       <li><a href="tel:+34640617961"><small>Phone</small><strong>+34 640 61 79 61</strong></a></li>
       <li><a href="https://www.linkedin.com/in/wouterjaarsma/" rel="noopener" target="_blank"><small>LinkedIn</small><strong>linkedin.com/in/wouterjaarsma</strong></a></li>
     </ul>
