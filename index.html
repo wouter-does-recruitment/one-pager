@@ -119,8 +119,9 @@ section:last-of-type{border-bottom:0}
 .current .field{margin-top:6px;font-size:15px;color:var(--muted)}
 .more{margin-top:20px;color:var(--muted)}
 .more a{font-weight:700}
-.two{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
-@media (min-width:640px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:40px 48px}
+@media (min-width:640px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}.tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.tools li{font-size:14px;font-weight:600;padding:5px 12px;border:1px solid var(--rule);border-radius:999px}
 .two h3{font-size:18px;font-weight:800;margin-bottom:8px}
 .models{margin:12px 0 0;padding-left:20px}
 
@@ -247,6 +248,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <p class="muted">Based in Barcelona, with an international network and search method. Searches regularly cover Spain, the Netherlands, Germany, France, Switzerland, the Nordics and the UK.</p>
         </div>
         <div>
+          <h3>Flexible capacity</h3>
+          <p class="muted">My capacity scales up or down with what you need, from a single critical hire to several searches at once. Ongoing support usually runs on a day rate.</p>
+        </div>
+        <div>
           <h3>Flexible fees</h3>
           <p class="muted">Structured around the venture’s stage and funding:</p>
           <ul class="models muted">
@@ -255,6 +260,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
             <li>Hybrid of cash and equity</li>
           </ul>
           <p class="muted" style="margin-top:12px">For selected ventures, I take part of the fee in equity when the hire is fundamental to creating enterprise value.</p>
+        </div>
+        <div>
+          <h3>AI in every search</h3>
+          <p class="muted">I build AI into my daily work to search faster and stay close to the latest technology, while the judgement and the conversations stay human.</p>
+          <ul class="tools" aria-label="AI tools I use">
+            <li>ChatGPT</li>
+            <li>Claude</li>
+            <li>Grok</li>
+          </ul>
         </div>
       </div>
     </div>
